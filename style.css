@@ -1,0 +1,41 @@
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    text-align: center;
+}
+
+header {
+    background: black;
+    color: white;
+    padding: 20px;
+}
+
+.hero {
+    background: beige;
+    padding: 60px 20px;
+}
+
+button {
+    padding: 10px 20px;
+    border: none;
+    background: black;
+    color: white;
+    cursor: pointer;
+}
+
+.produits {
+    padding: 40px;
+}
+
+.carte {
+    border: 1px solid #ddd;
+    margin: 20px auto;
+    width: 200px;
+    padding: 20px;
+}
+
+footer {
+    background: #111;
+    color: white;
+    padding: 20px;
+}
